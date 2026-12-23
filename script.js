@@ -13,7 +13,7 @@
       openBtn: "कार्ड खोलें",
       printShort: "प्रिंट",
       openingVerse:
-        "अल्लाह के फ़ज़्ल व करम से,<br />हमारे सगाई समारोह की ख़ुशियों में आपको<br />दिल से दावत देते हुए बहुत ख़ुशी हो रही है।",
+        "अल्लाह के फ़ज़्ल व करम से,<br />सगाई की इस ख़ूबसूरत तक़रीब में आपको<br />दिल से दावत देते हुए बहुत ख़ुशी हो रही है।",
       ceremonyBadge: "रस्म-ए-सगाई",
       month: "दिसंबर",
       weekday: "रविवार",
@@ -33,11 +33,11 @@
       hours: "घंटे",
       minutes: "मिनट",
       seconds: "सेकंड",
-      countdownDone: "✨ आज वह ख़ूबसूरत दिन आ गया है! आपका दिल से स्वागत है। ✨",
+      countdownDone: "✨ आज वह ख़ूबसूरत दिन आ गया है! आपका दिल से इस्तक़बाल है। ✨",
       scheduleTitle: "शाम की ख़ास बातें",
       slot1Time: "शाम 5:00 बजे",
       slot1Title: "दिल से इस्तक़बाल",
-      slot1Desc: "आप सभी का प्यार भरा स्वागत व मुलाक़ात",
+      slot1Desc: "अपनों से प्यार भरी मुलाक़ात और ख़ुशियों की शुरुआत",
       slot2Time: "शाम 6:00 बजे",
       slot2Title: "रस्म-ए-सगाई और दुआ",
       slot2Desc: "बड़ों की दुआओं के साथ ख़ुशी की रस्म",
@@ -288,8 +288,8 @@
       "DTSTAMP:20261223T070000Z",
       "DTSTART:20261227T113000Z",
       "DTEND:20261227T163000Z",
-      "SUMMARY:शाहिद & रुखसार — सगाई समारोह (Shahid & Rukhasar Engagement)",
-      `DESCRIPTION:अल्लाह के फ़ज़्ल व करम से शाहिद और रुखसार की सगाई की दावत में आपका दिल से स्वागत है।\\nGoogle Map: ${MAP_URL}`,
+      "SUMMARY:शाहिद & रुखसार — सगाई की तक़रीब (Shahid & Rukhasar Engagement)",
+      `DESCRIPTION:अल्लाह के फ़ज़्ल व करम से शाहिद और रुखसार की सगाई की दावत में आपका दिल से इस्तक़बाल है।\\nGoogle Map: ${MAP_URL}`,
       "LOCATION:Golden Mist, Behind Akashvani Kendra, Sai Mandir Road, Ram Nagar, Sangli, Maharashtra 416416",
       "END:VEVENT",
       "END:VCALENDAR",
@@ -314,7 +314,7 @@
   document.getElementById("shareWhatsappBtn").addEventListener("click", () => {
     const shareText =
       currentLang === "hi"
-        ? `बिस्मिल्लाहिर्रहमानिर्रहीम 🤍\n\nअल्लाह के फ़ज़्ल व करम से,\n*शाहिद & रुखसार* के सगाई समारोह की ख़ुशियों में आपको दिल से दावत देते हुए बहुत ख़ुशी हो रही है।\n\n📅 रविवार, 27 दिसंबर 2026\n🕔 शाम 5:00 बजे से\n📍 गोल्डन मिस्ट, राम नगर, सांगली\n\n🗺️ Google Map लोकेशन:\n${MAP_URL}\n\n📞 संपर्क करें:\nलालचंद नदाफ़: 9881875827\nचाँदसो नदाफ़: 9970760160\nरफ़ीक नदाफ़: 9421108620\nसोहेल नदाफ़: 9359652240\n\nतशरीफ़ लाकर हमारी ख़ुशियों को दोगुना करें! ✨`
+        ? `बिस्मिल्लाहिर्रहमानिर्रहीम 🤍\n\nअल्लाह के फ़ज़्ल व करम से,\n*शाहिद & रुखसार* की सगाई की तक़रीब में आपको दिल से दावत देते हुए बहुत ख़ुशी हो रही है।\n\n📅 रविवार, 27 दिसंबर 2026\n🕔 शाम 5:00 बजे से\n📍 गोल्डन मिस्ट, राम नगर, सांगली\n\n🗺️ Google Map लोकेशन:\n${MAP_URL}\n\n📞 संपर्क करें:\nलालचंद नदाफ़: 9881875827\nचाँदसो नदाफ़: 9970760160\nरफ़ीक नदाफ़: 9421108620\nसोहेल नदाफ़: 9359652240\n\nतशरीफ़ लाकर हमारी ख़ुशियों को दोगुना करें! ✨`
         : `Bismillah-ir-Rahman-ir-Rahim 🤍\n\nWith the blessings of Allah, we are delighted to invite you to celebrate the engagement ceremony of *Shahid & Rukhasar*.\n\n📅 Sunday, 27 December 2026\n🕔 05:00 PM onwards\n📍 Golden Mist, Ram Nagar, Sangli\n\n🗺️ Google Map Location:\n${MAP_URL}\n\n📞 Contact:\nLalchand Nadaf: 9881875827\nChandso Nadaf: 9970760160\nRafik Nadaf: 9421108620\nSohel Nadaf: 9359652240\n\nPlease join us with your prayers and blessings! ✨`;
 
     window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, "_blank", "noopener");

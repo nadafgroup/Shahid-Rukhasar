@@ -1,4 +1,4 @@
-# शाहिद & रुखसार — सगाई समारोह निमंत्रण (Shahid & Rukhasar Engagement Invitation)
+# शाहिद & रुखसार — सगाई की तक़रीब (Shahid & Rukhasar Engagement Invitation)
 
 डिजिटल हिन्दी सगाई निमंत्रण कार्ड (Google Map, QR कोड, लाइव काउंटडाउन और प्रिंट/PDF सपोर्ट के साथ)।
 
