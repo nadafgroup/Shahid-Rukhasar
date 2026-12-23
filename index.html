@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>शाहिद & रुखसार — सगाई समारोह निमंत्रण | 27 दिसंबर 2026</title>
+  <meta
+    name="description"
+    content="अल्लाह के फ़ज़्ल व करम से शाहिद और रुखसार के सगाई समारोह का सादर निमंत्रण — रविवार, 27 दिसंबर 2026, शाम 5:00 बजे, गोल्डन मिस्ट, सांगली।"
+  />
+
+  <!-- Open Graph for WhatsApp / Social Previews -->
+  <meta property="og:title" content="शाहिद & रुखसार — सगाई निमंत्रण" />
+  <meta property="og:description" content="27 दिसंबर 2026, शाम 5:00 बजे • गोल्डन मिस्ट, सांगली" />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Regal Devanagari + Classic Arabic Calligraphy + Editorial Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="lang-hi envelope-locked">
+  <!-- Subtle Floating Rose Petals Canvas -->
+  <canvas id="petalsCanvas" aria-hidden="true"></canvas>
+
+  <!-- Royal Wax-Seal Opening Curtain -->
+  <div id="openingOverlay" class="opening-overlay" role="dialog" aria-modal="true" aria-label="सगाई निमंत्रण खोलें">
+    <div class="overlay-inner">
+      <div class="overlay-frame" aria-hidden="true"></div>
+      <img
+        src="assets/floral-corner.png"
+        alt=""
+        class="overlay-floral overlay-floral-tl"
+        aria-hidden="true"
+      />
+      <img
+        src="assets/floral-corner.png"
+        alt=""
+        class="overlay-floral overlay-floral-br"
+        aria-hidden="true"
+      />
+
+      <p class="overlay-bismillah" lang="ar" dir="rtl">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+      <p class="overlay-kicker" data-i18n="overlayKicker">सगाई समारोह का सादर निमंत्रण</p>
+      <h1 class="overlay-names" data-i18n="coupleDisplay">शाहिद <span class="amp-heart">&amp;</span> रुखसार</h1>
+      <p class="overlay-date" data-i18n="overlayDate">रविवार • 27 दिसंबर 2026 • शाम 5:00 बजे</p>
+
+      <button id="openCardBtn" class="wax-seal-btn" type="button" aria-label="निमंत्रण कार्ड खोलें">
+        <span class="wax-ring" aria-hidden="true"></span>
+        <span class="wax-monogram" data-i18n="monogram">शा • रु</span>
+      </button>
+
+      <button id="openCardTextBtn" class="open-text-btn" type="button" data-i18n="openBtn">
+        निमंत्रण खोलें
+      </button>
+    </div>
+  </div>
+
+  <!-- Top Utility Floating Bar (Hidden in Print) -->
+  <header class="top-controls no-print" aria-label="त्वरित विकल्प">
+    <button id="langToggle" class="pill-btn" type="button" aria-label="भाषा बदलें">
+      <span class="lang-opt active" data-lang-label="hi">हिन्दी</span>
+      <span class="pill-sep">|</span>
+      <span class="lang-opt" data-lang-label="en">EN</span>
+    </button>
+    <button id="printTopBtn" class="pill-btn icon-pill" type="button" title="प्रिंट / PDF सेव करें" aria-label="कार्ड प्रिंट करें">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M6 9V2h12v7" />
+        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+        <rect x="6" y="14" width="12" height="8" rx="1" />
+      </svg>
+      <span data-i18n="printShort">प्रिंट</span>
+    </button>
+  </header>
+
+  <main class="page-wrapper">
+    <!-- SECTION 1: HERO LUXURY INVITATION CARD -->
+    <section class="card-stage reveal" aria-label="सगाई निमंत्रण पत्र">
+      <article class="invite-card" id="mainInviteCard">
+        <!-- Cotton Paper Texture Grain -->
+        <div class="paper-grain" aria-hidden="true"></div>
+
+        <!-- Overlapping Double Geometric Gold Wireframes (matching reference card) -->
+        <svg
+          class="gold-wireframe"
+          viewBox="0 0 700 980"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <polygon
+            points="54,48 640,80 658,928 32,906"
+            fill="none"
+            stroke="#c99d63"
+            stroke-width="2.4"
+            opacity="0.92"
+          />
+          <polygon
+            points="82,82 612,52 630,906 66,940"
+            fill="none"
+            stroke="#d4ae77"
+            stroke-width="1.9"
+            opacity="0.85"
+          />
+        </svg>
+
+        <!-- Watercolor Corner Floral Bouquets -->
+        <img
+          src="assets/floral-corner.png"
+          alt=""
+          class="card-floral floral-top-left"
+          aria-hidden="true"
+        />
+        <img
+          src="assets/floral-corner.png"
+          alt=""
+          class="card-floral floral-bottom-right"
+          aria-hidden="true"
+        />
+
+        <!-- Card Inner Content -->
+        <div class="card-content">
+          <!-- Arabic Bismillah Calligraphy -->
+          <div class="bismillah-block">
+            <p class="bismillah-arabic" lang="ar" dir="rtl">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+            <p class="bismillah-sub" data-i18n="bismillahSub">अल्लाह के नाम से जो बड़ा मेहरबान, निहायत रहम वाला है</p>
+          </div>
+
+          <!-- Opening Blessing Message -->
+          <p class="invite-verse" data-i18n="openingVerse">
+            अल्लाह तआला के फ़ज़्ल व करम से,<br />
+            हमें आपको हमारे सगाई समारोह में शामिल होने के लिए<br />
+            सादर आमंत्रित करते हुए अपार ख़ुशी हो रही है।
+          </p>
+
+          <!-- Centerpiece Heart & Intertwined Gold Engagement Rings -->
+          <div class="rings-wrap">
+            <img
+              src="assets/engagement-rings.png"
+              alt="फूलों के दिल में सजी हुई सोने की सगाई की अंगूठियाँ"
+              class="rings-img"
+            />
+          </div>
+
+          <!-- Ceremony Tag -->
+          <p class="ceremony-badge" data-i18n="ceremonyBadge">रस्म-ए-सगाई • सादर निमंत्रण</p>
+
+          <!-- Couple Names -->
+          <h1 class="couple-names" data-i18n="coupleDisplay">
+            शाहिद <span class="amp-heart">&amp;</span> रुखसार
+          </h1>
+          <p class="couple-subnames" id="coupleSubnames" aria-hidden="true">Shahid &amp; Rukhasar</p>
+
+          <!-- Editorial Date & Time Block (mirrors reference card structure) -->
+          <div class="date-block" aria-label="तारीख़ और समय: रविवार, 27 दिसंबर 2026, शाम 5:00 बजे">
+            <div class="date-month" data-i18n="month">दिसंबर</div>
+
+            <div class="date-grid">
+              <div class="date-side">
+                <span class="dotted-rule" aria-hidden="true"></span>
+                <span class="side-text" data-i18n="weekday">रविवार</span>
+                <span class="dotted-rule" aria-hidden="true"></span>
+              </div>
+
+              <div class="date-day-num" data-i18n="dayNum">27</div>
+
+              <div class="date-side">
+                <span class="dotted-rule" aria-hidden="true"></span>
+                <span class="side-text" data-i18n="time">शाम 5:00 बजे</span>
+                <span class="dotted-rule" aria-hidden="true"></span>
+              </div>
+            </div>
+
+            <div class="date-year" data-i18n="year">2026</div>
+          </div>
+
+          <!-- Closing Heartfelt Message -->
+          <p class="closing-verse" data-i18n="closingVerse">
+            कृपया इस ख़ास तारीख़ को सहेज कर रखें और ख़ुशियों,<br />
+            दुआओं और अपनेपन से भरी इस यादगार शाम में<br />
+            शामिल होकर हमें अपनी दुआओं से नवाज़ें।
+          </p>
+
+          <!-- Inline Venue & Crisp QR Code (Matching uploaded card footer) -->
+          <div class="card-venue-row">
+            <a
+              href="https://maps.app.goo.gl/FkLD4LPti3uFMh2SA"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="venue-link-inline"
+              title="गूगल मैप पर खोलें"
+            >
+              <svg class="pin-icon" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 21s-7-5.9-7-11a7 7 0 1 1 14 0c0 5.1-7 11-7 11Z" />
+                <circle cx="12" cy="10" r="2.6" />
+              </svg>
+              <span class="venue-inline-text">
+                <strong data-i18n="venueShort">गोल्डन मिस्ट, सांगली</strong>
+                <small data-i18n="venueHint">मैप के लिए क्लिक करें</small>
+              </span>
+            </a>
+
+            <a
+              href="https://maps.app.goo.gl/FkLD4LPti3uFMh2SA"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="card-qr-box"
+              title="गूगल मैप QR कोड — स्कैन करें"
+            >
+              <img src="assets/map-qr.svg" alt="गोल्डन मिस्ट, सांगली गूगल मैप QR कोड" />
+              <span data-i18n="scanLabel">स्कैन करें</span>
+            </a>
+          </div>
+
+          <!-- Primary Quick CTA inside card (no-print) -->
+          <div class="card-actions no-print">
+            <a href="#map-section" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="3 11 22 2 13 21 11 13 3 11" />
+              </svg>
+              <span data-i18n="viewMapBtn">गूगल मैप व दिशा देखें</span>
+            </a>
+            <button id="saveCalendarBtnTop" class="btn btn-outline" type="button">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+              <span data-i18n="saveDateBtn">तारीख़ सेव करें</span>
+            </button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- SECTION 2: LIVE COUNTDOWN -->
+    <section class="section-block countdown-section reveal no-print" aria-label="सगाई का काउंटडाउन">
+      <div class="ornament-divider" aria-hidden="true">
+        <span></span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+          <path d="M12 2l2.1 6.9L21 11l-6.9 2.1L12 20l-2.1-6.9L3 11l6.9-2.1L12 2z" />
+        </svg>
+        <span></span>
+      </div>
+
+      <h2 class="section-title" data-i18n="countdownTitle">शुभ घड़ी में शेष समय</h2>
+      <p class="section-sub" data-i18n="countdownSub">रविवार, 27 दिसंबर 2026 • शाम 5:00 बजे</p>
+
+      <div id="countdownGrid" class="countdown-grid" role="timer" aria-live="polite">
+        <div class="time-pill">
+          <span class="time-num" id="cdDays">00</span>
+          <span class="time-label" data-i18n="days">दिन</span>
+        </div>
+        <div class="time-pill">
+          <span class="time-num" id="cdHours">00</span>
+          <span class="time-label" data-i18n="hours">घंटे</span>
+        </div>
+        <div class="time-pill">
+          <span class="time-num" id="cdMinutes">00</span>
+          <span class="time-label" data-i18n="minutes">मिनट</span>
+        </div>
+        <div class="time-pill">
+          <span class="time-num" id="cdSeconds">00</span>
+          <span class="time-label" data-i18n="seconds">सेकंड</span>
+        </div>
+      </div>
+
+      <p id="countdownDone" class="countdown-done hidden" data-i18n="countdownDone">
+        ✨ आज वह ख़ूबसूरत दिन आ गया है! आपका हार्दिक स्वागत है। ✨
+      </p>
+    </section>
+
+    <!-- SECTION 3: PROGRAM TIMELINE -->
+    <section class="section-block timeline-section reveal" aria-label="समारोह की झलक">
+      <div class="soft-card">
+        <h2 class="section-title" data-i18n="scheduleTitle">समारोह की रूपरेखा</h2>
+        <div class="timeline-grid">
+          <div class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <p class="timeline-time" data-i18n="slot1Time">शाम 5:00 बजे</p>
+            <h3 data-i18n="slot1Title">इस्तक़बाल और स्वागत</h3>
+            <p data-i18n="slot1Desc">मेहमानों का प्यार भरा स्वागत व मुलाक़ात</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <p class="timeline-time" data-i18n="slot2Time">शाम 6:00 बजे</p>
+            <h3 data-i18n="slot2Title">रस्म-ए-सगाई व दुआ</h3>
+            <p data-i18n="slot2Desc">बड़ों की दुआओं के साथ मंगनी की रस्म</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <p class="timeline-time" data-i18n="slot3Time">शाम 7:30 बजे</p>
+            <h3 data-i18n="slot3Title">दावत-ए-आम</h3>
+            <p data-i18n="slot3Desc">परिवार व दोस्तों के साथ ख़ुशियों भरी दावत</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: INTERACTIVE GOOGLE MAP & VENUE -->
+    <section id="map-section" class="section-block map-section reveal" aria-label="कार्यक्रम स्थल और गूगल मैप">
+      <div class="soft-card map-card">
+        <div class="map-header">
+          <p class="mini-eyebrow" data-i18n="venueEyebrow">कार्यक्रम स्थल</p>
+          <h2 class="section-title" data-i18n="venueTitle">गोल्डन मिस्ट, सांगली</h2>
+          <p class="venue-address" id="venueAddress" data-i18n="venueAddress">
+            आकाशवाणी केंद्र के पीछे, साई मंदिर रोड, राम नगर, सांगली, महाराष्ट्र 416416
+          </p>
+        </div>
+
+        <div class="map-layout">
+          <!-- Live Embedded Google Map -->
+          <div class="map-frame-wrap">
+            <iframe
+              id="googleMapIframe"
+              title="गोल्डन मिस्ट, सांगली — गूगल मैप स्थान"
+              src="https://maps.google.com/maps?q=Golden%20Mist%20Farm%20House%2C%20Ram%20Nagar%2C%20Sangli%2C%20Maharashtra%20416416&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <!-- Venue Details + QR Code Side Panel -->
+          <aside class="map-side">
+            <div class="side-qr-panel">
+              <div class="side-qr-frame">
+                <img src="assets/map-qr.svg" alt="गोल्डन मिस्ट, सांगली गूगल मैप के लिए QR कोड" />
+              </div>
+              <h3 data-i18n="qrTitle">सीधा रास्ता पाएं</h3>
+              <p data-i18n="qrDesc">अपने मोबाइल कैमरे से यह QR कोड स्कैन करें और तुरंत गूगल मैप खोलें।</p>
+            </div>
+
+            <div class="landmark-box">
+              <p class="landmark-label" data-i18n="landmarkLabel">प्रमुख पहचान (Landmark)</p>
+              <p class="landmark-text" data-i18n="landmarkText">आकाशवाणी केंद्र (All India Radio) के पीछे, साई मंदिर रोड, राम नगर, सांगली</p>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Action Buttons Row -->
+        <div class="map-actions no-print">
+          <a
+            href="https://maps.app.goo.gl/FkLD4LPti3uFMh2SA"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 21s-7-5.9-7-11a7 7 0 1 1 14 0c0 5.1-7 11-7 11Z" />
+              <circle cx="12" cy="10" r="2.6" />
+            </svg>
+            <span data-i18n="openMapBtn">गूगल मैप पर दिशा खोलें</span>
+          </a>
+
+          <button id="copyAddressBtn" class="btn btn-outline" type="button">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" />
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+            </svg>
+            <span data-i18n="copyAddrBtn">पता कॉपी करें</span>
+          </button>
+
+          <button id="saveCalendarBtn" class="btn btn-outline" type="button">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+            <span data-i18n="addCalBtn">कैलेंडर में जोड़ें</span>
+          </button>
+
+          <button id="shareWhatsappBtn" class="btn btn-whatsapp" type="button">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2a10 10 0 0 0-8.65 15l-1.2 4.4 4.5-1.18A10 10 0 1 0 12.04 2Zm5.82 14.13c-.25.7-1.45 1.35-2 1.43-.52.08-1.17.11-1.9-.12a17.2 17.2 0 0 1-1.7-.63 13.3 13.3 0 0 1-5.13-4.53c-.57-.77-1.37-2.04-1.37-3.17s.6-1.69.85-1.93c.22-.22.58-.31.92-.31h.3c.21 0 .45.01.66.52.25.6.85 2.07.92 2.22.08.15.13.33.03.53-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.3-.13.6.17.3.78 1.28 1.67 2.08 1.15 1.02 2.11 1.34 2.42 1.49.3.15.48.13.66-.08.17-.2.75-.87.95-1.17.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.18 1.42Z" />
+            </svg>
+            <span data-i18n="shareBtn">WhatsApp पर शेयर करें</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: HOST CONTACT DETAILS -->
+    <section id="contact-section" class="section-block contact-section reveal" aria-label="संपर्क सूत्र">
+      <div class="soft-card contact-card">
+        <p class="mini-eyebrow" data-i18n="contactEyebrow">निमंत्रक व संपर्क सूत्र</p>
+        <h2 class="section-title" data-i18n="contactTitle">किसी भी जानकारी हेतु संपर्क करें</h2>
+
+        <div class="contact-grid">
+          <div class="contact-person">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </span>
+            <h3 data-i18n="host1Name">लालचंद नदाफ़</h3>
+            <a class="contact-phone" href="tel:+919881875827">9881875827</a>
+            <div class="contact-btns no-print">
+              <a class="mini-btn mini-call" href="tel:+919881875827">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+                <span data-i18n="callBtn">कॉल करें</span>
+              </a>
+              <a class="mini-btn mini-wa" href="https://wa.me/919881875827" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2a10 10 0 0 0-8.65 15l-1.2 4.4 4.5-1.18A10 10 0 1 0 12.04 2Zm5.82 14.13c-.25.7-1.45 1.35-2 1.43-.52.08-1.17.11-1.9-.12a17.2 17.2 0 0 1-1.7-.63 13.3 13.3 0 0 1-5.13-4.53c-.57-.77-1.37-2.04-1.37-3.17s.6-1.69.85-1.93c.22-.22.58-.31.92-.31h.3c.21 0 .45.01.66.52.25.6.85 2.07.92 2.22.08.15.13.33.03.53-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.3-.13.6.17.3.78 1.28 1.67 2.08 1.15 1.02 2.11 1.34 2.42 1.49.3.15.48.13.66-.08.17-.2.75-.87.95-1.17.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.18 1.42Z" />
+                </svg>
+                <span>WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-person">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </span>
+            <h3 data-i18n="host2Name">चाँदसो नदाफ़</h3>
+            <a class="contact-phone" href="tel:+919970760160">9970760160</a>
+            <div class="contact-btns no-print">
+              <a class="mini-btn mini-call" href="tel:+919970760160">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+                <span data-i18n="callBtn">कॉल करें</span>
+              </a>
+              <a class="mini-btn mini-wa" href="https://wa.me/919970760160" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2a10 10 0 0 0-8.65 15l-1.2 4.4 4.5-1.18A10 10 0 1 0 12.04 2Zm5.82 14.13c-.25.7-1.45 1.35-2 1.43-.52.08-1.17.11-1.9-.12a17.2 17.2 0 0 1-1.7-.63 13.3 13.3 0 0 1-5.13-4.53c-.57-.77-1.37-2.04-1.37-3.17s.6-1.69.85-1.93c.22-.22.58-.31.92-.31h.3c.21 0 .45.01.66.52.25.6.85 2.07.92 2.22.08.15.13.33.03.53-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.3-.13.6.17.3.78 1.28 1.67 2.08 1.15 1.02 2.11 1.34 2.42 1.49.3.15.48.13.66-.08.17-.2.75-.87.95-1.17.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.58.35.07.12.07.72-.18 1.42Z" />
+                </svg>
+                <span>WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer reveal">
+      <div class="ornament-divider" aria-hidden="true">
+        <span></span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+        </svg>
+        <span></span>
+      </div>
+      <p class="footer-note" data-i18n="footerNote">आपकी दुआओं और उपस्थिति की स्नेहपूर्ण प्रतीक्षा में</p>
+      <p class="footer-names" data-i18n="coupleFooter">शाहिद &amp; रुखसार</p>
+      <p class="footer-meta" data-i18n="footerMeta">27 दिसंबर 2026 • गोल्डन मिस्ट, सांगली</p>
+
+      <button id="printFooterBtn" class="print-link no-print" type="button" data-i18n="printFullBtn">
+        🖨️ निमंत्रण कार्ड प्रिंट / PDF सेव करें
+      </button>
+    </footer>
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
