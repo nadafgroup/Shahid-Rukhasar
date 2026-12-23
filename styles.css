@@ -97,12 +97,82 @@ body.envelope-locked {
   overflow: hidden;
 }
 
+@property --border-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+@keyframes spinBorder {
+  to {
+    --border-angle: 360deg;
+  }
+}
+
+@keyframes innerGlowPulse {
+  0%, 100% {
+    border-color: rgba(201, 157, 99, 0.42);
+    box-shadow: inset 0 0 0 rgba(223, 190, 143, 0);
+  }
+  50% {
+    border-color: rgba(216, 154, 158, 0.72);
+    box-shadow: inset 0 0 18px rgba(223, 190, 143, 0.16);
+  }
+}
+
+@keyframes crestTwinkle {
+  0%, 100% {
+    transform: translateX(-50%) rotate(45deg) scale(1);
+    box-shadow: 0 0 0 0 rgba(201, 157, 99, 0.25);
+  }
+  50% {
+    transform: translateX(-50%) rotate(45deg) scale(1.16);
+    box-shadow: 0 0 12px 2px rgba(223, 190, 143, 0.55);
+  }
+}
+
+@keyframes cornerShimmer {
+  0%, 100% {
+    opacity: 0.78;
+    filter: drop-shadow(0 0 0 rgba(201, 157, 99, 0));
+  }
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 5px rgba(223, 190, 143, 0.65));
+  }
+}
+
 .overlay-frame {
   position: absolute;
   inset: 16px;
-  border: 1.5px solid var(--gold);
+  border: 1.5px solid rgba(201, 157, 99, 0.55);
   border-radius: 10px;
   pointer-events: none;
+  z-index: 2;
+}
+
+.overlay-frame::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 10px;
+  padding: 2.5px;
+  background: conic-gradient(
+    from var(--border-angle),
+    rgba(201, 157, 99, 0.35) 0deg,
+    #f5e3c2 55deg,
+    #c76e73 110deg,
+    rgba(141, 28, 43, 0.65) 165deg,
+    #dfbe8f 225deg,
+    rgba(201, 157, 99, 0.3) 300deg,
+    rgba(201, 157, 99, 0.35) 360deg
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+  animation: spinBorder 7s linear infinite;
 }
 
 .overlay-frame::after {
@@ -323,9 +393,39 @@ body.envelope-locked {
     radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, 0.65), transparent 55%),
     var(--bg-ivory);
   border-radius: var(--radius-card);
-  box-shadow: var(--shadow-card);
+  box-shadow:
+    var(--shadow-card),
+    0 0 0 1px rgba(201, 157, 99, 0.25);
   overflow: hidden;
   padding: clamp(54px, 8vw, 92px) clamp(24px, 6vw, 68px);
+}
+
+/* Animated luxury gold & rose-gold foil border */
+.invite-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 4px;
+  background: conic-gradient(
+    from var(--border-angle),
+    rgba(201, 157, 99, 0.42) 0deg,
+    #f9ebcf 40deg,
+    #c99d63 85deg,
+    #8d1c2b 130deg,
+    #d89a9e 170deg,
+    rgba(201, 157, 99, 0.35) 220deg,
+    #f9ebcf 275deg,
+    #c99d63 320deg,
+    rgba(201, 157, 99, 0.42) 360deg
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 4;
+  animation: spinBorder 6.5s linear infinite;
 }
 
 /* Subtle SVG cotton paper texture */
@@ -337,13 +437,100 @@ body.envelope-locked {
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.18'/%3E%3C/svg%3E");
 }
 
-.gold-wireframe {
+/* Royal Symmetrical Double Ornamental Frame */
+.royal-frame {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  inset: 16px;
+  border-radius: 14px;
   pointer-events: none;
   z-index: 1;
+  border: 1.5px solid rgba(201, 157, 99, 0.48);
+}
+
+/* Shimmering rotating gold & rose-gold rim along the symmetrical frame */
+.royal-frame::before {
+  content: "";
+  position: absolute;
+  inset: -1.5px;
+  border-radius: inherit;
+  padding: 2px;
+  background: conic-gradient(
+    from var(--border-angle),
+    transparent 0deg,
+    rgba(223, 190, 143, 0.35) 35deg,
+    #f6e3be 75deg,
+    #c76e73 110deg,
+    transparent 150deg,
+    transparent 200deg,
+    rgba(201, 157, 99, 0.5) 245deg,
+    #f6e3be 285deg,
+    transparent 335deg
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+  animation: spinBorder 9s linear infinite reverse;
+}
+
+.royal-frame-inner {
+  position: absolute;
+  inset: 8px;
+  border-radius: 9px;
+  border: 1px solid rgba(201, 157, 99, 0.45);
+  animation: innerGlowPulse 5s ease-in-out infinite;
+}
+
+.royal-frame-inner::after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border-radius: 6px;
+  border: 1px dashed rgba(201, 157, 99, 0.35);
+}
+
+/* Symmetrical top & bottom diamond crests */
+.royal-crest {
+  position: absolute;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  background: linear-gradient(135deg, #f6e3be 0%, #c99d63 55%, #8d1c2b 100%);
+  border: 1.5px solid #fdfbf6;
+  outline: 1px solid rgba(201, 157, 99, 0.7);
+  transform: translateX(-50%) rotate(45deg);
+  animation: crestTwinkle 3.8s ease-in-out infinite;
+  z-index: 2;
+}
+
+.royal-crest-top {
+  top: -6px;
+}
+
+.royal-crest-bottom {
+  bottom: -6px;
+  animation-delay: 1.9s;
+}
+
+/* Filigree corner medallions in open corners (TR & BL) */
+.royal-corner {
+  position: absolute;
+  width: clamp(46px, 9vw, 66px);
+  height: auto;
+  animation: cornerShimmer 4.5s ease-in-out infinite;
+}
+
+.royal-corner-tr {
+  top: 4px;
+  right: 4px;
+}
+
+.royal-corner-bl {
+  bottom: 4px;
+  left: 4px;
+  transform: rotate(180deg);
+  animation-delay: 2.25s;
 }
 
 .card-floral {
@@ -1246,6 +1433,20 @@ body.lang-en .couple-subnames {
   }
 }
 
+/* ---------- Reduced Motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .invite-card::after,
+  .overlay-frame::before,
+  .royal-frame::before,
+  .royal-frame-inner,
+  .royal-crest,
+  .royal-corner,
+  .rings-img,
+  .wax-ring {
+    animation: none !important;
+  }
+}
+
 /* ---------- Print / PDF Mode ---------- */
 @media print {
   @page {
@@ -1283,6 +1484,20 @@ body.lang-en .couple-subnames {
     display: flex;
     flex-direction: column;
     justify-content: center;
+  }
+
+  .invite-card::after,
+  .overlay-frame::before,
+  .royal-frame::before {
+    display: none !important;
+  }
+
+  .royal-frame-inner,
+  .royal-crest,
+  .royal-corner {
+    animation: none !important;
+    filter: none !important;
+    box-shadow: none !important;
   }
 
   .soft-card {

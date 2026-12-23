@@ -22,7 +22,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body class="lang-hi envelope-locked">
   <!-- Subtle Floating Rose Petals Canvas -->
@@ -85,28 +85,50 @@
         <!-- Cotton Paper Texture Grain -->
         <div class="paper-grain" aria-hidden="true"></div>
 
-        <!-- Overlapping Double Geometric Gold Wireframes (matching reference card) -->
-        <svg
-          class="gold-wireframe"
-          viewBox="0 0 700 980"
-          preserveAspectRatio="none"
-          aria-hidden="true"
-        >
-          <polygon
-            points="54,48 640,80 658,928 32,906"
-            fill="none"
-            stroke="#c99d63"
-            stroke-width="2.4"
-            opacity="0.92"
-          />
-          <polygon
-            points="82,82 612,52 630,906 66,940"
-            fill="none"
-            stroke="#d4ae77"
-            stroke-width="1.9"
-            opacity="0.85"
-          />
-        </svg>
+        <!-- Royal Symmetrical Animated Gold Ornamental Frame -->
+        <div class="royal-frame" aria-hidden="true">
+          <div class="royal-frame-inner"></div>
+          <span class="royal-crest royal-crest-top"></span>
+          <span class="royal-crest royal-crest-bottom"></span>
+
+          <svg class="royal-corner royal-corner-tr" width="64" height="64" viewBox="0 0 80 80" fill="none">
+            <path d="M74 6H26C18 6 12 12 12 20V26" stroke="url(#cornerGold)" stroke-width="1.8" stroke-linecap="round" />
+            <path d="M74 6V54C74 62 68 68 60 68H54" stroke="url(#cornerGold)" stroke-width="1.8" stroke-linecap="round" />
+            <path d="M74 16H36C28 16 24 20 24 28" stroke="url(#cornerGold)" stroke-width="1.1" opacity="0.78" />
+            <path d="M64 6V44C64 52 60 56 52 56" stroke="url(#cornerGold)" stroke-width="1.1" opacity="0.78" />
+            <path d="M74 6C60 8 52 16 50 30C60 22 66 16 74 6Z" fill="#dfbe8f" opacity="0.45" />
+            <circle cx="56" cy="24" r="2.6" fill="#c99d63" />
+            <circle cx="44" cy="11" r="1.8" fill="#d89a9e" />
+            <circle cx="69" cy="36" r="1.8" fill="#d89a9e" />
+            <path d="M56 17L58.5 21.5L63 24L58.5 26.5L56 31L53.5 26.5L49 24L53.5 21.5Z" fill="none" stroke="#b98647" stroke-width="1" opacity="0.9" />
+            <defs>
+              <linearGradient id="cornerGold" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#f2ddb8" />
+                <stop offset="50%" stop-color="#c99d63" />
+                <stop offset="100%" stop-color="#966c35" />
+              </linearGradient>
+            </defs>
+          </svg>
+
+          <svg class="royal-corner royal-corner-bl" width="64" height="64" viewBox="0 0 80 80" fill="none">
+            <path d="M74 6H26C18 6 12 12 12 20V26" stroke="url(#cornerGold2)" stroke-width="1.8" stroke-linecap="round" />
+            <path d="M74 6V54C74 62 68 68 60 68H54" stroke="url(#cornerGold2)" stroke-width="1.8" stroke-linecap="round" />
+            <path d="M74 16H36C28 16 24 20 24 28" stroke="url(#cornerGold2)" stroke-width="1.1" opacity="0.78" />
+            <path d="M64 6V44C64 52 60 56 52 56" stroke="url(#cornerGold2)" stroke-width="1.1" opacity="0.78" />
+            <path d="M74 6C60 8 52 16 50 30C60 22 66 16 74 6Z" fill="#dfbe8f" opacity="0.45" />
+            <circle cx="56" cy="24" r="2.6" fill="#c99d63" />
+            <circle cx="44" cy="11" r="1.8" fill="#d89a9e" />
+            <circle cx="69" cy="36" r="1.8" fill="#d89a9e" />
+            <path d="M56 17L58.5 21.5L63 24L58.5 26.5L56 31L53.5 26.5L49 24L53.5 21.5Z" fill="none" stroke="#b98647" stroke-width="1" opacity="0.9" />
+            <defs>
+              <linearGradient id="cornerGold2" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#f2ddb8" />
+                <stop offset="50%" stop-color="#c99d63" />
+                <stop offset="100%" stop-color="#966c35" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
 
         <!-- Watercolor Corner Floral Bouquets -->
         <img
