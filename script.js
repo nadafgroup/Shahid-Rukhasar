@@ -60,6 +60,8 @@
       contactTitle: "किसी भी जानकारी हेतु संपर्क करें",
       host1Name: "लालचंद नदाफ़",
       host2Name: "चाँदसो नदाफ़",
+      host3Name: "रफ़ीक नदाफ़",
+      host4Name: "सोहेल नदाफ़",
       callBtn: "कॉल करें",
       footerNote: "आपकी दुआओं और उपस्थिति की स्नेहपूर्ण प्रतीक्षा में",
       footerMeta: "27 दिसंबर 2026 • गोल्डन मिस्ट, सांगली",
@@ -124,6 +126,8 @@
       contactTitle: "For Any Assistance, Please Contact",
       host1Name: "Lalchand Nadaf",
       host2Name: "Chandso Nadaf",
+      host3Name: "Rafik Nadaf",
+      host4Name: "Sohel Nadaf",
       callBtn: "Call Now",
       footerNote: "Awaiting your prayers and gracious presence",
       footerMeta: "27 December 2026 • Golden Mist, Sangli",
@@ -312,8 +316,8 @@
   document.getElementById("shareWhatsappBtn").addEventListener("click", () => {
     const shareText =
       currentLang === "hi"
-        ? `बिमिल्लाहिर्रहमानिर्रहीम 🤍\n\nअल्लाह तआला के फ़ज़्ल व करम से,\nहमें आपको *शाहिद & रुखसार* के सगाई समारोह में सादर आमंत्रित करते हुए अपार ख़ुशी हो रही है।\n\n📅 रविवार, 27 दिसंबर 2026\n🕔 शाम 5:00 बजे से\n📍 गोल्डन मिस्ट, राम नगर, सांगली\n\n🗺️ Google Map लोकेशन:\n${MAP_URL}\n\n📞 संपर्क सूत्र:\nलालचंद नदाफ़: 9881875827\nचाँदसो नदाफ़: 9970760160\n\nकृपया अपनी दुआओं के साथ ज़रूर पधारें! ✨`
-        : `Bismillah-ir-Rahman-ir-Rahim 🤍\n\nWith the blessings of Allah, we are delighted to invite you to celebrate the engagement ceremony of *Shahid & Rukhasar*.\n\n📅 Sunday, 27 December 2026\n🕔 05:00 PM onwards\n📍 Golden Mist, Ram Nagar, Sangli\n\n🗺️ Google Map Location:\n${MAP_URL}\n\n📞 Contact:\nLalchand Nadaf: 9881875827\nChandso Nadaf: 9970760160\n\nPlease join us with your prayers and blessings! ✨`;
+        ? `बिमिल्लाहिर्रहमानिर्रहीम 🤍\n\nअल्लाह तआला के फ़ज़्ल व करम से,\nहमें आपको *शाहिद & रुखसार* के सगाई समारोह में सादर आमंत्रित करते हुए अपार ख़ुशी हो रही है।\n\n📅 रविवार, 27 दिसंबर 2026\n🕔 शाम 5:00 बजे से\n📍 गोल्डन मिस्ट, राम नगर, सांगली\n\n🗺️ Google Map लोकेशन:\n${MAP_URL}\n\n📞 संपर्क सूत्र:\nलालचंद नदाफ़: 9881875827\nचाँदसो नदाफ़: 9970760160\nरफ़ीक नदाफ़: 9421108620\nसोहेल नदाफ़: 9359652240\n\nकृपया अपनी दुआओं के साथ ज़रूर पधारें! ✨`
+        : `Bismillah-ir-Rahman-ir-Rahim 🤍\n\nWith the blessings of Allah, we are delighted to invite you to celebrate the engagement ceremony of *Shahid & Rukhasar*.\n\n📅 Sunday, 27 December 2026\n🕔 05:00 PM onwards\n📍 Golden Mist, Ram Nagar, Sangli\n\n🗺️ Google Map Location:\n${MAP_URL}\n\n📞 Contact:\nLalchand Nadaf: 9881875827\nChandso Nadaf: 9970760160\nRafik Nadaf: 9421108620\nSohel Nadaf: 9359652240\n\nPlease join us with your prayers and blessings! ✨`;
 
     window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, "_blank", "noopener");
   });
