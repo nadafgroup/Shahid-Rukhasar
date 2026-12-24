@@ -1,14 +1,14 @@
 (() => {
   const MAP_URL = "https://maps.app.goo.gl/FkLD4LPti3uFMh2SA";
-  const EVENT_START_ISO = "2026-12-27T17:00:00+05:30";
+  const EVENT_START_ISO = "2026-12-28T17:00:00+05:30";
 
   const i18n = {
     hi: {
-      title: "शाहिद & रुखसार — सगाई की दावत | 27 दिसंबर 2026",
+      title: "शाहिद & रुखसार — सगाई की दावत | 28 दिसंबर 2026",
       overlayKicker: "सगाई की ख़ुशियों का पैग़ाम",
       coupleDisplay: 'शाहिद <span class="amp-heart">&amp;</span> रुखसार',
       coupleFooter: 'शाहिद <span class="amp-heart">&amp;</span> रुखसार',
-      overlayDate: "रविवार • 27 दिसंबर 2026 • शाम 5:00 बजे",
+      overlayDate: "सोमवार • 28 दिसंबर 2026 • शाम 5:00 बजे",
       monogram: "शा • रु",
       openBtn: "कार्ड खोलें",
       printShort: "प्रिंट",
@@ -16,8 +16,8 @@
         "अल्लाह के फ़ज़्ल व करम से,<br />सगाई की इस ख़ूबसूरत तक़रीब में आपको<br />दिल से दावत देते हुए बहुत ख़ुशी हो रही है।",
       ceremonyBadge: "रस्म-ए-सगाई",
       month: "दिसंबर",
-      weekday: "रविवार",
-      dayNum: "27",
+      weekday: "सोमवार",
+      dayNum: "28",
       time: "शाम 5:00 बजे",
       year: "2026",
       closingVerse:
@@ -28,7 +28,7 @@
       viewMapBtn: "गूगल मैप देखें",
       saveDateBtn: "तारीख़ सेव करें",
       countdownTitle: "इस ख़ुशी के पल में बाक़ी वक़्त",
-      countdownSub: "रविवार, 27 दिसंबर 2026 • शाम 5:00 बजे",
+      countdownSub: "सोमवार, 28 दिसंबर 2026 • शाम 5:00 बजे",
       days: "दिन",
       hours: "घंटे",
       minutes: "मिनट",
@@ -63,17 +63,17 @@
       host4Name: "सोहेल नदाफ़",
       callBtn: "कॉल करें",
       footerNote: "आपकी दुआओं और आने का दिल से इंतज़ार रहेगा",
-      footerMeta: "27 दिसंबर 2026 • गोल्डन मिस्ट, सांगली",
+      footerMeta: "28 दिसंबर 2026 • गोल्डन मिस्ट, सांगली",
       printFullBtn: "🖨️ कार्ड प्रिंट / PDF सेव करें",
       toastCopiedAddr: "पता कॉपी हो गया!",
       toastCalDownloaded: "कैलेंडर फ़ाइल (.ics) डाउनलोड हो गई!",
     },
     en: {
-      title: "Shahid & Rukhasar — Engagement Invitation | 27 December 2026",
+      title: "Shahid & Rukhasar — Engagement Invitation | 28 December 2026",
       overlayKicker: "Engagement Celebration",
       coupleDisplay: 'Shahid <span class="amp-heart">&amp;</span> Rukhasar',
       coupleFooter: 'Shahid <span class="amp-heart">&amp;</span> Rukhasar',
-      overlayDate: "Sunday • 27 December 2026 • 05:00 PM",
+      overlayDate: "Monday • 28 December 2026 • 05:00 PM",
       monogram: "S • R",
       openBtn: "Open Card",
       printShort: "Print",
@@ -81,8 +81,8 @@
         "With the blessings of Allah,<br />we are delighted to invite you to celebrate<br />our engagement ceremony with us.",
       ceremonyBadge: "Engagement Ceremony",
       month: "December",
-      weekday: "Sunday",
-      dayNum: "27",
+      weekday: "Monday",
+      dayNum: "28",
       time: "At 05:00 PM",
       year: "2026",
       closingVerse:
@@ -93,7 +93,7 @@
       viewMapBtn: "View Google Map & Directions",
       saveDateBtn: "Save the Date",
       countdownTitle: "Counting Down to Our Celebration",
-      countdownSub: "Sunday, 27 December 2026 • 05:00 PM IST",
+      countdownSub: "Monday, 28 December 2026 • 05:00 PM IST",
       days: "Days",
       hours: "Hours",
       minutes: "Minutes",
@@ -128,7 +128,7 @@
       host4Name: "Sohel Nadaf",
       callBtn: "Call Now",
       footerNote: "Awaiting your prayers and gracious presence",
-      footerMeta: "27 December 2026 • Golden Mist, Sangli",
+      footerMeta: "28 December 2026 • Golden Mist, Sangli",
       printFullBtn: "🖨️ Print Invitation / Save as PDF",
       toastCopiedAddr: "Address copied to clipboard!",
       toastCalDownloaded: "Calendar file (.ics) downloaded!",
@@ -214,7 +214,7 @@
     applyLanguage(currentLang === "hi" ? "en" : "hi");
   });
 
-  /* ---------- Live Countdown Timer ---------- */
+  /* ---------- Live Countdown Timer (28 December 2026, 5:00 PM IST) ---------- */
   const cdDays = document.getElementById("cdDays");
   const cdHours = document.getElementById("cdHours");
   const cdMinutes = document.getElementById("cdMinutes");
@@ -275,7 +275,7 @@
     copyText(addr, i18n[currentLang].toastCopiedAddr);
   });
 
-  /* ---------- Add to Calendar (.ics download) ---------- */
+  /* ---------- Add to Calendar (.ics download for 28 Dec 2026) ---------- */
   function downloadICS() {
     const icsLines = [
       "BEGIN:VCALENDAR",
@@ -284,10 +284,10 @@
       "CALSCALE:GREGORIAN",
       "METHOD:PUBLISH",
       "BEGIN:VEVENT",
-      "UID:shahid-rukhasar-engagement-20261227@invitation",
-      "DTSTAMP:20261223T070000Z",
-      "DTSTART:20261227T113000Z",
-      "DTEND:20261227T163000Z",
+      "UID:shahid-rukhasar-engagement-20261228@invitation",
+      "DTSTAMP:20261224T114000Z",
+      "DTSTART:20261228T113000Z",
+      "DTEND:20261228T163000Z",
       "SUMMARY:शाहिद & रुखसार — सगाई की तक़रीब (Shahid & Rukhasar Engagement)",
       `DESCRIPTION:अल्लाह के फ़ज़्ल व करम से शाहिद और रुखसार की सगाई की दावत में आपका दिल से इस्तक़बाल है।\\nGoogle Map: ${MAP_URL}`,
       "LOCATION:Golden Mist, Behind Akashvani Kendra, Sai Mandir Road, Ram Nagar, Sangli, Maharashtra 416416",
@@ -299,7 +299,7 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "Shahid-Rukhasar-Engagement-27-Dec-2026.ics";
+    a.download = "Shahid-Rukhasar-Engagement-28-Dec-2026.ics";
     document.body.appendChild(a);
     a.click();
     a.remove();
@@ -314,8 +314,8 @@
   document.getElementById("shareWhatsappBtn").addEventListener("click", () => {
     const shareText =
       currentLang === "hi"
-        ? `बिस्मिल्लाहिर्रहमानिर्रहीम 🤍\n\nअल्लाह के फ़ज़्ल व करम से,\n*शाहिद & रुखसार* की सगाई की तक़रीब में आपको दिल से दावत देते हुए बहुत ख़ुशी हो रही है।\n\n📅 रविवार, 27 दिसंबर 2026\n🕔 शाम 5:00 बजे से\n📍 गोल्डन मिस्ट, राम नगर, सांगली\n\n🗺️ Google Map लोकेशन:\n${MAP_URL}\n\n📞 संपर्क करें:\nरफ़ीक नदाफ़: 9421108620\nलालचंद नदाफ़: 9881875827\nचाँदसो नदाफ़: 9970760160\nसोहेल नदाफ़: 9359652240\n\nतशरीफ़ लाकर हमारी ख़ुशियों को दोगुना करें! ✨`
-        : `Bismillah-ir-Rahman-ir-Rahim 🤍\n\nWith the blessings of Allah, we are delighted to invite you to celebrate the engagement ceremony of *Shahid & Rukhasar*.\n\n📅 Sunday, 27 December 2026\n🕔 05:00 PM onwards\n📍 Golden Mist, Ram Nagar, Sangli\n\n🗺️ Google Map Location:\n${MAP_URL}\n\n📞 Contact:\nRafik Nadaf: 9421108620\nLalchand Nadaf: 9881875827\nChandso Nadaf: 9970760160\nSohel Nadaf: 9359652240\n\nPlease join us with your prayers and blessings! ✨`;
+        ? `बिस्मिल्लाहिर्रहमानिर्रहीम 🤍\n\nअल्लाह के फ़ज़्ल व करम से,\n*शाहिद & रुखसार* की सगाई की तक़रीब में आपको दिल से दावत देते हुए बहुत ख़ुशी हो रही है।\n\n📅 सोमवार, 28 दिसंबर 2026\n🕔 शाम 5:00 बजे से\n📍 गोल्डन मिस्ट, राम नगर, सांगली\n\n🗺️ Google Map लोकेशन:\n${MAP_URL}\n\n📞 संपर्क करें:\nरफ़ीक नदाफ़: 9421108620\nलालचंद नदाफ़: 9881875827\nचाँदसो नदाफ़: 9970760160\nसोहेल नदाफ़: 9359652240\n\nतशरीफ़ लाकर हमारी ख़ुशियों को दोगुना करें! ✨`
+        : `Bismillah-ir-Rahman-ir-Rahim 🤍\n\nWith the blessings of Allah, we are delighted to invite you to celebrate the engagement ceremony of *Shahid & Rukhasar*.\n\n📅 Monday, 28 December 2026\n🕔 05:00 PM onwards\n📍 Golden Mist, Ram Nagar, Sangli\n\n🗺️ Google Map Location:\n${MAP_URL}\n\n📞 Contact:\nRafik Nadaf: 9421108620\nLalchand Nadaf: 9881875827\nChandso Nadaf: 9970760160\nSohel Nadaf: 9359652240\n\nPlease join us with your prayers and blessings! ✨`;
 
     window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, "_blank", "noopener");
   });
